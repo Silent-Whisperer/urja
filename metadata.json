@@ -1,0 +1,6 @@
+{
+  "name": "UrjaFlex India",
+  "description": "Intelligent industrial energy management, 3D factory digital twin, MP tariff optimisation, and grid resilience platform for India's manufacturing MSMEs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
